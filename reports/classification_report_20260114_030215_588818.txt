@@ -1,0 +1,19 @@
+XGBoost Classification Report
+Run ID: 20260114_030215_588818
+Model: RF(ADASYN)
+accuracy: 0.7639360155113912
+precision_macro: 0.5680738858581211
+recall_macro: 0.43121797059190853
+f1_macro: 0.45610705218693054
+gate_t: 0.8
+gate_margin: 0.05
+
+              precision    recall  f1-score   support
+
+           0     0.7949    0.9359    0.8596      9561
+           1     0.4487    0.2150    0.2907      1465
+           2     0.4606    0.1428    0.2180      1352
+
+    accuracy                         0.7639     12378
+   macro avg     0.5681    0.4312    0.4561     12378
+weighted avg     0.7174    0.7639    0.7222     12378

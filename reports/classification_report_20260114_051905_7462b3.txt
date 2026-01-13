@@ -1,0 +1,19 @@
+XGBoost Classification Report
+Run ID: 20260114_051905_7462b3
+Model: 1D-CNN window=32
+accuracy: 0.7626899450371807
+precision_macro: 0.3843972898378323
+recall_macro: 0.36749139987882967
+f1_macro: 0.3535294888083982
+t: 0.8
+margin: 0.0
+
+              precision    recall  f1-score   support
+
+           0     0.7785    0.9684    0.8631      9557
+           1     0.0000    0.0000    0.0000      1465
+           2     0.3747    0.1341    0.1975      1350
+
+    accuracy                         0.7627     12372
+   macro avg     0.3844    0.3675    0.3535     12372
+weighted avg     0.6422    0.7627    0.6883     12372

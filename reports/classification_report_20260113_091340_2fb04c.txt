@@ -1,0 +1,15 @@
+XGBoost Classification Report
+Run ID: 20260113_091340_2fb04c
+Train size: 49511
+Test size: 12378
+Model: XGBoost
+
+              precision    recall  f1-score   support
+
+        Hold       0.95      0.64      0.76      9561
+        Sell       0.42      0.89      0.57      1465
+         Buy       0.41      0.85      0.55      1352
+
+    accuracy                           0.69     12378
+   macro avg       0.59      0.79      0.63     12378
+weighted avg       0.82      0.69      0.72     12378

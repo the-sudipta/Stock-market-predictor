@@ -1,0 +1,19 @@
+XGBoost Classification Report
+Run ID: 20260114_051232_525872
+Model: SVM(TimeSeriesCalibrated)
+accuracy: 0.7704798836645662
+precision_macro: 0.5560955698213685
+recall_macro: 0.35232886070332975
+f1_macro: 0.33283523175011726
+t: 0.35
+margin: 0.08
+
+              precision    recall  f1-score   support
+
+           0     0.7764    0.9872    0.8692      9561
+           1     0.4571    0.0328    0.0611      1465
+           2     0.4348    0.0370    0.0682      1352
+
+    accuracy                         0.7705     12378
+   macro avg     0.5561    0.3523    0.3328     12378
+weighted avg     0.7013    0.7705    0.6861     12378

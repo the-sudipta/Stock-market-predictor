@@ -1,0 +1,11 @@
+[RF + ADASYN] Classification Report
+
+              precision    recall  f1-score   support
+
+           0     0.7880    0.6424    0.7078      7797
+           1     0.3485    0.5990    0.4406      2289
+           2     0.3891    0.3543    0.3709      2292
+
+    accuracy                         0.5810     12378
+   macro avg     0.5085    0.5319    0.5064     12378
+weighted avg     0.6328    0.5810    0.5960     12378

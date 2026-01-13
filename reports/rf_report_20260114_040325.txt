@@ -1,0 +1,11 @@
+[RF] Classification Report (RAW)
+
+              precision    recall  f1-score   support
+
+           0     0.9221    0.6725    0.7778      9561
+           1     0.4303    0.8539    0.5723      1465
+           2     0.4095    0.7567    0.5314      1352
+
+    accuracy                         0.7032     12378
+   macro avg     0.5873    0.7610    0.6272     12378
+weighted avg     0.8079    0.7032    0.7266     12378
